@@ -1,0 +1,78 @@
+
+balance: '{primary|ff0000}[⚡]{accent|ff6600} Чарджи{text|ffffe6} игрока {highlight|ffff00}{who}{text|ffffe6}:{highlight|ffff00} {sum} ✦'
+history:
+  empty: '{accent|ff6600}[i]{text|ffffe6} История пуста.'
+  header: '{accent|ff6600}[i]{text|ffffe6} Последние операции:'
+  line: ' {accent|ff6600}●<#8C8C8C> {when} {change}<#8C8C8C> — {text|ffffe6}{origin}'
+  plus: '{success|00ff00}+{sum} ✦'
+  minus: '{primary|ff0000}-{sum} ✦'
+
+error:
+  usage_console: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Команда доступна только игроку.'
+  usage_player: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Использование:{highlight|ffff00} /charges'
+  usage_admin: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Использование:{highlight|ffff00} /charges [give|take|set] [ник] [число] [источник]'
+  player: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Игрок{highlight|ffff00} {who}{text|ffffe6} не найден!'
+  amount: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Некорректное число:{highlight|ffff00} {value}'
+  permission: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} У Вас недостаточно прав!'
+  menu: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Меню временно недоступно.'
+
+admin:
+  give: '{success|00ff00}[✔]{text|ffffe6} Игроку{highlight|ffff00} {who}{text|ffffe6} выдано{highlight|ffff00} {sum} ✦'
+  take: '{success|00ff00}[✔]{text|ffffe6} У игрока{highlight|ffff00} {who}{text|ffffe6} списано{highlight|ffff00} {sum} ✦'
+  take_short: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} У игрока{highlight|ffff00} {who}{text|ffffe6} только{highlight|ffff00} {sum} ✦'
+  set: '{success|00ff00}[✔]{text|ffffe6} Баланс игрока{highlight|ffff00} {who}{text|ffffe6} теперь{highlight|ffff00} {sum} ✦'
+  reset: '{success|00ff00}[✔]{text|ffffe6} Лимиты покупок игрока{highlight|ffff00} {who}{text|ffffe6} сброшены.'
+  reset_all: '{success|00ff00}[✔]{text|ffffe6} Лимиты покупок сброшены у всех игроков.'
+  reload: '{success|00ff00}[✔]{text|ffffe6} Настройки и товары BruhFunCharges перечитаны.'
+  cashback: '{success|00ff00}[✔]{text|ffffe6} Кэшбэк игроку{highlight|ffff00} {who}{text|ffffe6}:{highlight|ffff00} {sum} ✦{text|ffffe6} ({what})'
+  usage_cashback: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Использование:{highlight|ffff00} /charges cashback [priv|tokens] [ник] [рубли|токены]'
+
+notify:
+  give: '{accent|ff6600}[⚡]{text|ffffe6} Вам начислено{highlight|ffff00} {sum} ✦<#8C8C8C> ({origin})'
+  burn: '{primary|ff0000}[🔥]{text|ffffe6} Сгорело{highlight|ffff00} {sum} ✦{text|ffffe6} — тратьте чарджи сразу!'
+
+buy:
+  ok: '{success|00ff00}[✔] Успешная покупка!'
+  no_funds: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Недостаточно средств:{highlight|ffff00} Чарджи{text|ffffe6}!'
+  no_space: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} У Вас нет места в{highlight|ffff00} Инвентаре{text|ffffe6}!'
+  limit: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Вы достигли{highlight|ffff00} лимита{text|ffffe6} покупок этого товара!'
+  total: '{primary|ff0000}[✘] Ошибка!{text|ffffe6} Вы достигли{highlight|ffff00} общего лимита{text|ffffe6} покупок за неделю!'
+
+shop:
+  line: '<st><#FF0066>                         '
+  price: '<#FF0066> ✦{text|ffffe6} Цена: <#FF0066>{sum} ✦'
+  amount: '<#0099CC> ⚕{text|ffffe6} Кол-во: <#00FFFF>{range} {unit}'
+  balance: '<#986AE5> ⛁{text|ffffe6} Баланс: <#986AE5>{sum} ✦'
+  limit: '<#0099CC>◆ {text|ffffe6}Лимит: <#00FFFF>{used}<#8C8C8C>/<#0099CC>{max}'
+  limit_total: '<#CC0000>✥ {text|ffffe6}Общий лимит: <#FF0066>{used}<#8C8C8C>/<#CC0000>{max}'
+  can_buy: ' <#FF0066>➥{text|ffffe6} Можно купить <#FF0066>{count} {goods}'
+  goods_one: 'товар'
+  goods_few: 'товара'
+  goods_many: 'товаров'
+
+burn:
+  none: '{text|ffffe6}Ближайших сгораний нет'
+  row: ' <#FF0066>●{text|ffffe6} {sum} ✦<#8C8C8C> — через {text|ffffe6}{left}'
+menu:
+  mine: ' <#8C8C8C>(ваша)'
+  history_none: '{text|ffffe6}Операций пока нет'
+  history_row: ' <#8C8C8C>{when} {change}<#8C8C8C> {origin}'
+
+time:
+  date: 'dd.MM HH:mm'
+  days: '{big}д {small}ч'
+  hours: '{big}ч {small}м'
+  minutes: '{big}м {small}с'
+  seconds: '{big}с'
+
+source:
+  donate: 'Кэшбэк за донат'
+  battlepass: 'Боевой пропуск'
+  clan: 'Клан'
+  top: 'Топ'
+  admin: 'Администрация'
+  refund: 'Возврат'
+  burn: 'Сгорание'
+
+papi:
+  no_burn: 'нет'

@@ -1,0 +1,599 @@
+Products:
+  don_potion:
+    Title: '[⚗] Случайное донзелье'
+    Slot: 12
+    Price: 129
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'ei give %player% zelie-gneva 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% zelie-assasina 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% zelie-palladina 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% svyataya-voda 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% zelie-radiacii 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% snotvornoe 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% hlopushka 1'
+  sphere_random:
+    Title: '[★] Случайная сфера'
+    Slot: 16
+    Price: 890
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% satira'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% haosa'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% aresa'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% ikara'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% gidry'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% bestii'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% erida'
+  block_damager:
+    Title: '[★] Блок дамагер'
+    Slot: 27
+    Price: 1790
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunblocks give BlockItems Damager %player% 1'
+  mod_fix:
+    Title: '[⚡] Модификатор починки'
+    Slot: 31
+    Price: 679
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunmodificators give %player% Fix 1'
+  sphere_titan:
+    Title: '[★] Сфера Титана'
+    Slot: 34
+    Price: 3490
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% titan'
+  egg_creeper:
+    Title: '[$] Яйцо призыва крипера'
+    Slot: 23
+    Price: 37900
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'spawnersmob give %player% creeper_spawn_egg 1'
+  signal_fire:
+    Title: 'Сигнальный огонь'
+    Slot: 11
+    Price: 7490
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunevents give MiniEvent mystic %player% 1 legendary'
+  talisman_random:
+    Title: '[✦] Случайный талисман'
+    Slot: 25
+    Price: 2390
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% krushitelya'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% razdora'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% tirana'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% yarosti'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% vihrya'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% mraka'
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% demona'
+  tal_karatel:
+    Title: 'Талисман Карателя'
+    Slot: 43
+    Price: 7490
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfuntalismans give %player% karatelya'
+  spawner_empty:
+    Title: '[☠] Пустой спавнер'
+    Slot: 9
+    Price: 3290
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'spawnersmob give %player% spawner 1'
+  key_ominous:
+    Title: '[☠] Зловещий ключ испытаний'
+    Slot: 14
+    Price: 579
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% ominous_trial_key 1'
+  key_trial:
+    Title: '[✦] Ключ испытаний'
+    Slot: 15
+    Price: 139
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% trial_key 1'
+  altar_undead:
+    Title: '[★] Алтарь Нежити'
+    Slot: 20
+    Price: 279
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunevents give MiniEvent altar %player% 1'
+  skin_random:
+    Title: '[✦] Случайный скин'
+    Slot: 41
+    Price: 79
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Frozen %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Insidious %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Cursed %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Painful %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Singular %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Inevitable %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Flame %player% 1'
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give SkinItem Dragon %player% 1'
+  helmet_random:
+    Title: '[✦] Случайный шлем'
+    Slot: 17
+    Price: 279
+    Rewards:
+      - Weight: 1
+        Gear:
+          Materials:
+            - 'DIAMOND_HELMET'
+            - 'NETHERITE_HELMET'
+          Enchants:
+            protection:
+              Min: 3
+              Max: 5
+              Chance: 100
+            unbreaking:
+              Min: 3
+              Max: 5
+              Chance: 100
+            mending:
+              Min: 1
+              Max: 1
+              Chance: 60
+            aqua_affinity:
+              Min: 1
+              Max: 1
+              Chance: 60
+            projectile_protection:
+              Min: 3
+              Max: 5
+              Chance: 50
+            respiration:
+              Min: 2
+              Max: 3
+              Chance: 50
+  potion_random:
+    Title: '[🧪] Случайное зелье'
+    Slot: 21
+    Price: 29
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% potion[potion_contents={custom_effects:[{id:"minecraft:strength",amplifier:2,duration:{rand:12000-18000}}]}] 1'
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% potion[potion_contents={custom_effects:[{id:"minecraft:speed",amplifier:2,duration:{rand:12000-18000}}]}] 1'
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% potion[potion_contents={custom_effects:[{id:"minecraft:regeneration",amplifier:0,duration:{rand:600-1800}}]}] 1'
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% potion[potion_contents={custom_effects:[{id:"minecraft:instant_health",amplifier:1,duration:1}]}] 1'
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% potion[potion_contents={custom_effects:[{id:"minecraft:jump_boost",amplifier:{rand:0-2},duration:{rand:300-900}}]}] 1'
+  egg_blaze:
+    Title: '[🔥] Яйцо ифрита'
+    Slot: 24
+    Price: 1379
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'spawnersmob give %player% blaze_spawn_egg 1'
+  tnt_white:
+    Title: '[★] TNT - TIER WHITE'
+    Slot: 19
+    Price: 199
+    Amount:
+      Min: 3
+      Max: 15
+      Unit: 'шт.'
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give TNTItems TierWhite %player% {amount}'
+  chestplate_random:
+    Title: '[✦] Случайный нагрудник'
+    Slot: 26
+    Price: 279
+    Rewards:
+      - Weight: 1
+        Gear:
+          Materials:
+            - 'DIAMOND_CHESTPLATE'
+            - 'NETHERITE_CHESTPLATE'
+          Enchants:
+            protection:
+              Min: 3
+              Max: 5
+              Chance: 100
+            unbreaking:
+              Min: 3
+              Max: 5
+              Chance: 100
+            mending:
+              Min: 1
+              Max: 1
+              Chance: 60
+            projectile_protection:
+              Min: 3
+              Max: 5
+              Chance: 50
+            fire_protection:
+              Min: 3
+              Max: 5
+              Chance: 50
+  dynamite:
+    Title: '[✶] Динамит'
+    Slot: 28
+    Price: 179
+    Amount:
+      Min: 32
+      Max: 64
+      Unit: 'шт.'
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% tnt {amount}'
+  arrow_random:
+    Title: '[🏹] Случайная стрела'
+    Slot: 30
+    Price: 79
+    Amount:
+      Min: 16
+      Max: 16
+      Unit: 'шт.'
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'ei give %player% strela-zeus {amount}'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% strela-svet {amount}'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% strela-muchitel {amount}'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% strela-obleden {amount}'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% strela-terapii {amount}'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% strela-krov {amount}'
+  golden_apple:
+    Title: '[❤] Чарка'
+    Slot: 32
+    Price: 149
+    Amount:
+      Min: 3
+      Max: 7
+      Unit: 'шт.'
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% enchanted_golden_apple {amount}'
+  mystic_beacon:
+    Title: '[★] Загадочный маяк'
+    Slot: 29
+    Price: 249
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'ei give %player% zagadochnyy-mayak 1'
+  pickaxe_random:
+    Title: '[⛏] Случайная кирка'
+    Slot: 33
+    Price: 459
+    Rewards:
+      - Weight: 6
+        Gear:
+          Materials:
+            - 'DIAMOND_PICKAXE'
+            - 'NETHERITE_PICKAXE'
+          Enchants:
+            efficiency:
+              Min: 4
+              Max: 7
+              Chance: 100
+            unbreaking:
+              Min: 3
+              Max: 5
+              Chance: 100
+            fortune:
+              Min: 3
+              Max: 5
+              Chance: 50
+            silk_touch:
+              Min: 1
+              Max: 1
+              Chance: 20
+            mending:
+              Min: 1
+              Max: 1
+              Chance: 60
+      - Weight: 1
+        Commands:
+          - 'ei give %player% kirka-krushitelya 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% kirka-satany 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% top-kirka 1'
+  leggings_random:
+    Title: '[✦] Случайные поножи'
+    Slot: 35
+    Price: 279
+    Rewards:
+      - Weight: 1
+        Gear:
+          Materials:
+            - 'DIAMOND_LEGGINGS'
+            - 'NETHERITE_LEGGINGS'
+          Enchants:
+            protection:
+              Min: 3
+              Max: 5
+              Chance: 100
+            unbreaking:
+              Min: 3
+              Max: 5
+              Chance: 100
+            mending:
+              Min: 1
+              Max: 1
+              Chance: 60
+            projectile_protection:
+              Min: 3
+              Max: 5
+              Chance: 50
+            fire_protection:
+              Min: 3
+              Max: 5
+              Chance: 50
+  dragon_egg:
+    Title: '[✦] Яйцо дракона'
+    Slot: 37
+    Price: 749
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% dragon_egg 1'
+  exp_bottles:
+    Title: '[★] Опыт'
+    Slot: 39
+    Price: 49
+    Amount:
+      Min: 15
+      Max: 50
+      Unit: 'ур. шт.'
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bottleexp give {amount} %player%'
+  sword_random:
+    Title: '[🗡] Случайный меч'
+    Slot: 42
+    Price: 399
+    Rewards:
+      - Weight: 4
+        Gear:
+          Materials:
+            - 'DIAMOND_SWORD'
+            - 'NETHERITE_SWORD'
+          Enchants:
+            sharpness:
+              Min: 4
+              Max: 7
+              Chance: 70
+            smite:
+              Min: 4
+              Max: 7
+              Chance: 30
+            bane_of_arthropods:
+              Min: 4
+              Max: 7
+              Chance: 30
+            looting:
+              Min: 3
+              Max: 5
+              Chance: 60
+            knockback:
+              Min: 1
+              Max: 2
+              Chance: 40
+            fire_aspect:
+              Min: 1
+              Max: 2
+              Chance: 50
+            unbreaking:
+              Min: 3
+              Max: 5
+              Chance: 100
+            mending:
+              Min: 1
+              Max: 1
+              Chance: 60
+      - Weight: 1
+        Commands:
+          - 'ei give %player% mech-krushitelya 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% mech-satany 1'
+      - Weight: 1
+        Commands:
+          - 'ei give %player% katana 1'
+  boots_random:
+    Title: '[✦] Случайные ботинки'
+    Slot: 44
+    Price: 279
+    Rewards:
+      - Weight: 1
+        Gear:
+          Materials:
+            - 'DIAMOND_BOOTS'
+            - 'NETHERITE_BOOTS'
+          Enchants:
+            protection:
+              Min: 3
+              Max: 5
+              Chance: 100
+            unbreaking:
+              Min: 3
+              Max: 5
+              Chance: 100
+            mending:
+              Min: 1
+              Max: 1
+              Chance: 60
+            projectile_protection:
+              Min: 3
+              Max: 5
+              Chance: 50
+            feather_falling:
+              Min: 3
+              Max: 5
+              Chance: 70
+  mod_fly:
+    Title: '[⚡] Модификатор полёта'
+    Slot: 13
+    Price: 749
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunmodificators give %player% Fly 1'
+  mod_workbench:
+    Title: '[⚡] Модификатор верстака'
+    Slot: 40
+    Price: 99
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunmodificators give %player% Wb 1'
+  airdrop:
+    Title: '[★] Аирдроп'
+    Slot: 38
+    Price: 679
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunevents give MiniEvent airdrop %player% 1'
+  tnt_black:
+    Title: '[★] TNT - TIER BLACK'
+    Slot: 10
+    Price: 249
+    Amount:
+      Min: 1
+      Max: 5
+      Unit: 'шт.'
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunitems give TNTItems TierBlack %player% {amount}'
+  mod_auction:
+    Title: '[⚡] Модификатор аукциона'
+    Slot: 22
+    Price: 399
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunmodificators give %player% Auction5 1'
+  region_25:
+    Title: '[★] Регион 25x25'
+    Slot: 36
+    Price: 23900
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'minecraft:give %player% chain_command_block[custom_name=''["",{"text":"[★] ","color":"#51E147","italic":false},{"text":"Регион 25x25","color":"#A3FF32","italic":false}]'',lore=[''["",{"text":"❖","color":"#51E147","italic":false},{"text":" Размер: ","color":"#FFFFE6","italic":false},{"text":"25x25","color":"#A3FF32","italic":false},{"text":" блоков","color":"#FFFFE6","italic":false}]'',''{"text":""}'',''["",{"text":"ℹ","color":"#51E147","italic":false},{"text":" Поставь блок, чтобы","color":"#FFFFE6","italic":false}]'',''{"text":"создать регион","color":"#FFFFE6","italic":false}'',''{"text":""}'',''["",{"text":"⚠","color":"#FFFF00","italic":false},{"text":" Не выпадает после взрыва!","color":"#FFFFE6","italic":false}]'']] 1'
+  chunker_1x1:
+    Title: '[★] Прогрузчик чанков [1x1]'
+    Slot: 18
+    Price: 1290
+    Limit: 1
+    Rewards:
+      - Weight: 1
+        Commands:
+          - 'bruhfunblocks give BlockItems ChunksLoader1x1 %player% 1'

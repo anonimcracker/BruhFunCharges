@@ -1,0 +1,43 @@
+id: 'bruhfuncharges:confirm'
+provider: 'bruhfuncharges:confirm'
+type: 'chest'
+size: 27
+title: '<font:minecraft:ts>%bruhfunsettings_theme_title%0B<white>1E2z2L</white></font>'
+menu-events:
+  on_open:
+    commands:
+      - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+items:
+  buy:
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Купить]'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы подтвердить покупку'
+    material: 'paper'
+    model_data: &a1
+      floats: 1
+      flags: []
+      colors: []
+      strings: []
+    all_flags: true
+    slot: '0,1,2,9,10,11,18,19,20'
+    on_click:
+      commands:
+        - '[PLUGIN] buy'
+  cancel:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Отменить]'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отменить'
+    material: 'paper'
+    model_data: *a1
+    all_flags: true
+    slot: '6,7,8,15,16,17,24,25,26'
+    on_click:
+      commands:
+        - '[BACK]'
+  icon:
+    name: '{Название}'
+    lore:
+      - '{Лор}'
+    material: '{Материал}'
+    all_flags: true
+    slot: 13

@@ -1,0 +1,17 @@
+name: BruhFunCharges
+version: 1.0
+main: t.me.bruhstudio.bruhfuncharges.ChargesPlugin
+api-version: '1.21'
+depend:
+- BruhFunMenu
+- BLib
+- PlaceholderAPI
+- BruhFunSettings
+softdepend:
+- BruhFunBattlepass
+commands:
+  charges: {}
+  chargeshop: {}
+authors:
+- Lapsha
+website: https://t.me/bruhstudio
