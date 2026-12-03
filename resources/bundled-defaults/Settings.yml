@@ -1,0 +1,49 @@
+Database:
+  managed-by: sql-settings.yml
+Burn:
+  Enabled: true
+  IntervalSeconds: 60
+  Default: 45d
+  Window: 5
+  Sources:
+    admin: 45d
+Sources:
+  Known:
+  - donate
+  - battlepass
+  - clan
+  - top
+  - admin
+  - refund
+  - burn
+History:
+  Shown: 10
+  InMenu: 3
+  Kept: 200
+Notify:
+  Give: true
+  Burn: true
+Limits:
+  StatusPlaceholder: '%bruhfunbattlepass_status%'
+  DefaultStatus: Common
+  Totals:
+    Common: 2
+    Premium: 4
+    Supreme: 6
+Weekly:
+  Enabled: true
+  Zone: Europe/Moscow
+  Day: MONDAY
+  Time: 00:00
+Cashback:
+  Privileges-Per-Ruble: 5
+  Tokens-Per-Charge: 100
+Shop:
+  FreeSlots: 1
+Sounds:
+  Click: minecraft:ui.button.click 1 1
+  Error: minecraft:entity.creeper.hurt 1 1
+  Success: minecraft:entity.player.levelup 1 1
+Menus:
+  Shop: bruhfuncharges:shop
+  Confirm: bruhfuncharges:confirm

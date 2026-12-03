@@ -1,0 +1,684 @@
+id: 'bruhfuncharges:shop'
+provider: 'bruhfuncharges:shop'
+type: 'chest'
+size: 54
+title: '<b>%bruhfunsettings_theme_primary_or_ff0000%✦ %bruhfunsettings_theme_accent_or_ff6600%Бонусный чардж'
+menu-events:
+  on_open:
+    commands:
+      - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+items:
+  don_potion:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[⚗]%bruhfunsettings_theme_accent_or_986ae5% Случайное донзелье"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#8B0000>[★]<white> <#8B0000>З<#A20E00>е<gradient:#B91C00:#FF4500>лье </gradient><#FF5300>Г<gradient:#FF6100:#FF8C00>нева</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#414345>[★]<white> <#414345>З<#463E40>е<gradient:#4B393A:#800000>лье Ассасина</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#D1FF5B>[★]<white> <#D1FF5B>З<#D6FF6C>е<gradient:#DBFF7D:#F3FFD3>лье Па</gradient><#EEFFC2>л<gradient:#E9FFB1:#D1FF5B>ладина</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#FFFFCB>[★]<white> <#FFFFCB>С<#FFFFBC>в<gradient:#FFFFAC:#FFFE32>ятая вода</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#FFF73A>[★]<white> <#FFF73A>З<#F7F550>е<gradient:#EEF366:#CCECBF>лье Р</gradient><#C4EDBF>а<gradient:#BCF0AA:#93FF3E>диации</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#3F0D9A>[★]<white> <#3F0D9A>С<#31209F>н<gradient:#2332A5:#0C66B8>отво</gradient><#2371C4>р<gradient:#3A7CD1:#6992E9>ное</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#FF1493>[★]<white> <#FF0055>Х<#FF3F3D>л<#FF7E24>о<#FFBD0C>п<#DBE21D>у<gradient:#92EC57:#00FFCC>шка</gradient>"
+      - '{БлокЦены}'
+    potion_contents:
+      strength: '600 4'
+      slowness: '600 3'
+    color: '#993333'
+    material: 'splash_potion'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm don_potion'
+  sphere_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[★]%bruhfunsettings_theme_accent_or_986ae5% Случайная сфера"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Сатира"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Хаоса"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Ареса"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Икара"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Гидры"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Бестии"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Эрида"
+      - '{БлокЦены}'
+    enchantments:
+      vanishing_curse: 1
+    max_stack_size: 1
+    material: 'basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDI3ODU4MjQ5MSwKICAicHJvZmlsZUlkIiA6ICJhZWNkODIxZTQyYzE0ZDJlOThmNTA1OTg1MWI5OWMzNyIsCiAgInByb2ZpbGVOYW1lIiA6ICJSb2RyaVgyMDc1IiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2M2ODAzZTZkNTY2N2EyZDYxMDYyOGJjM2IzMmY4NjNjZGE0OTVjNDY1NjE2ZGU2NTVjYjMyOTkzM2I2MWFmNzciLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=='
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm sphere_random'
+  block_damager:
+    name: '<#FF4800>[<#FF4C00>★<#FF5000>]<#FF5400> <#FF5900>Б<#FF5D00>л<#FF6100>о<#FF6500>к<#FF6900> <#FF6D00>д<#FF7100>а<#FF7500>м<#FF7A00>а<#FF7E00>г<#FF8200>е<#FF8600>р'
+    lore:
+      - '<dark_gray>●%bruhfunsettings_theme_muted_or_8c8c8c% <gray>Каст: <blue>Нанесение урона'
+      - '<dark_gray>●%bruhfunsettings_theme_muted_or_8c8c8c% <gray>Радиус: <blue>1,5 блока'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'jigsaw'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm block_damager'
+  mod_fix:
+    name: '<#FFAF67>[<#F99F6E>⚡<#F48F75>]<#EE7F7D> <#E86F84>М<#E25F8B>о<#DD5092>д<#D74099>и<#D130A0>ф<#CB20A8>и<#C610AF>к<#C000B6>а<#B810BD>т<#B020C3>о<#A831CA>р<#A041D1> <#9851D7>п<#9161DE>о<#8971E4>ч<#8181EB>и<#7992F2>н<#71A2F8>к<#69B2FF>и'
+    lore:
+      - '<gray>После активации:'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Доступ к <blue>/fix'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Длительность:<blue> 1 час'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Активировать модификатор'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[SHIFT+ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Без подтверждения'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'amethyst_shard'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm mod_fix'
+  sphere_titan:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Сфера Титана'
+    lore:
+      - '<gray>Мощь Титанов крепка,'
+      - '<gray>Дарует стойкость стали,'
+      - '<gray>Но тяжелит шаг.'
+      - '{БлокЦены}'
+    enchantments:
+      vanishing_curse: 1
+    max_stack_size: 1
+    material: 'basehead-ewogICJ0aW1lc3RhbXAiIDogMTc1MDM1NDQ1NTE5MiwKICAicHJvZmlsZUlkIiA6ICJkOTcwYzEzZTM4YWI0NzlhOTY1OGM1ZDQ1MjZkMTM0YiIsCiAgInByb2ZpbGVOYW1lIiA6ICJDcmltcHlMYWNlODUxMjciLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODFlOTY5ODQ1OGI3ODQxYzk2YWU0ZjI0ZWM4NGFlMDE3MjQxMDA2NDFjNTY0ZTJhN2IxODVmNDA2ZThlZDIzIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0='
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm sphere_titan'
+  egg_creeper:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[$] %bruhfunsettings_theme_accent_or_ff6600%Яйцо призыва крипера'
+    lore:
+      - '%bruhfunsettings_theme_success_or_00ff00%[100% шанс в спавнере]'
+      - '{БлокЦены}'
+    material: 'creeper_spawn_egg'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm egg_creeper'
+  signal_fire:
+    name: '<b><obf><#950000>xxx</obf><gradient:#950000:#F60000> Сигнальн</gradient><#EC0000>ы<gradient:#E10000:#950000>й огонь </gradient><obf><#950000>xxx'
+    lore:
+      - '<white>Уровень лута: <#ADFF00>Л<#B5F100>е<#BDE300>г<#C6D500>е<#CEC700>н<#D6BA00>д<#DEAC00>а<#E69E00>р<#EF9000>н<#F78200>ы<#FF7400>й'
+      - ''
+      - '<gray>При помощи этого предмета'
+      - '<gray>можно призвать оригинальный'
+      - '<gray>Мистический Сундук!'
+      - '{БлокЦены}'
+    material: 'soul_campfire'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm signal_fire'
+  talisman_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Случайный талисман"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><obf><#8D0000>xxx</obf><gradient:#8D0000:#F90000> Талисман К</gradient><#ED0000>р<gradient:#E10000:#8D0000>ушителя </gradient><obf><#8D0000>xxx"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Талисман Раздора"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Талисман Тирана"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Талисман Ярости"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Талисман Вихря"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Талисман Мрака"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% %bruhfunsettings_theme_primary_or_ff0000%[★]%bruhfunsettings_theme_accent_or_ff6600% Талисман Демона"
+      - '{БлокЦены}'
+    material: 'totem_of_undying'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm talisman_random'
+  burns:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[🔥]%bruhfunsettings_theme_text_or_ffffe6% Ближайшие сгорания"
+    lore:
+      - ''
+      - '{БлокСгорания}'
+      - ''
+      - "%bruhfunsettings_theme_highlight_or_ff0066%⚠%bruhfunsettings_theme_text_or_ffffe6% Чарджи могут%bruhfunsettings_theme_highlight_or_ff0066% сгорать%bruhfunsettings_theme_text_or_ffffe6% —"
+      - '%bruhfunsettings_theme_text_or_ffffe6%тратьте их сразу!'
+    material: 'fire_charge'
+    all_flags: true
+  tal_karatel:
+    name: '<b><obf><#A80B0B>xxx</obf><gradient:#A80B0B:#AC25D5> Талисман </gradient><#9B2FD4>К<gradient:#8938D3:#0F7BCA>арателя </gradient><obf><#0F7BCA>xxx'
+    lore:
+      - '<gray>Несёт строгий приговор,'
+      - '<gray>Карая всех врагов,'
+      - '<gray>Но ослабляя тело.'
+      - '{БлокЦены}'
+    material: 'totem_of_undying'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm tal_karatel'
+  balance:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_text_or_ffffe6% Баланс: %bruhfunsettings_theme_primary_or_ff0066%{Баланс} ✦"
+    lore: []
+    material: 'nether_star'
+    all_flags: true
+  howto:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[ℹ]%bruhfunsettings_theme_text_or_ffffe6% Как получить и лимиты"
+    lore:
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Как получить:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_highlight_or_ff0066% Кэшбэк%bruhfunsettings_theme_text_or_ffffe6% за донат"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_highlight_or_ff0066% Боевой пропуск"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_highlight_or_ff0066% Кланы%bruhfunsettings_theme_text_or_ffffe6%: задания, БП, уровень"
+      - ''
+      - "%bruhfunsettings_theme_danger_or_cc0000%✥ %bruhfunsettings_theme_text_or_ffffe6%Куплено за неделю: %bruhfunsettings_theme_highlight_or_ff0066%{ЛимитИспользовано}"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐ %bruhfunsettings_theme_text_or_ffffe6%Лимиты редких товаров:"
+      - ' %bruhfunsettings_theme_muted_or_8c8c8c%● Обычный%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffff00%{Лимит_Common}{Метка_Common}'
+      - " %bruhfunsettings_theme_accent_or_00ffff%● Премиум%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffff00%4 в неделю, 20 за вайп"
+      - " %bruhfunsettings_theme_highlight_or_ff00ff%● Суприм%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffff00%8 в неделю, 30 за вайп"
+      - " %bruhfunsettings_theme_accent_or_ff6600%● Элит%bruhfunsettings_theme_text_or_ffffe6%: %bruhfunsettings_theme_highlight_or_ffff00%12 в неделю, 45 за вайп"
+      - " %bruhfunsettings_theme_accent_or_986ae5%➥%bruhfunsettings_theme_text_or_ffffe6% Купить подписку:%bruhfunsettings_theme_highlight_or_ff0066% /sub"
+    material: 'book'
+    all_flags: true
+  spawner_empty:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[☠]%bruhfunsettings_theme_accent_or_986ae5% Пустой спавнер"
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Моб — через яйцо призыва'
+      - '%bruhfunsettings_theme_success_or_00ff00%[100% шанс в спавнере]'
+      - '{БлокЦены}'
+    material: 'spawner'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm spawner_empty'
+  key_ominous:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[☠]%bruhfunsettings_theme_accent_or_986ae5% Зловещий ключ испытаний"
+    lore:
+      - '{БлокЦены}'
+    material: 'ominous_trial_key'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm key_ominous'
+  key_trial:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Ключ испытаний"
+    lore:
+      - '{БлокЦены}'
+    material: 'trial_key'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm key_trial'
+  altar_undead:
+    name: '<#333333>[<#34433D>★<#365348>]<#376352> <#38745C>А<#398466>л<#3B9471>т<#3CA47B>а<#3DB485>р<#36AD83>ь<#2EA681> <#279F7E>Н<#1F997C>е<#18927A>ж<#108B78>и<#098475>т<#017D73>и'
+    lore:
+      - " %bruhfunsettings_theme_accent_or_23a392%➥ Установите%bruhfunsettings_theme_text_or_ffffe6%, чтобы появился"
+      - '%bruhfunsettings_theme_text_or_ffffe6%портал в преисподнюю,'
+      - "%bruhfunsettings_theme_text_or_ffffe6%призывающий %bruhfunsettings_theme_highlight_or_3db485%Монстров"
+      - '{БлокЦены}'
+    material: 'end_portal_frame'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm altar_undead'
+  skin_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Случайный скин"
+    lore:
+      - "%bruhfunsettings_theme_text_or_ffffe6%Скин для%bruhfunsettings_theme_highlight_or_ff0066% трапки"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - ' <#FF6C00>[★] Ледяной скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Коварный скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Проклятый скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Мучительный скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Сингулярный скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Неизбежный скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Пламенный скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Драконий скин%bruhfunsettings_theme_text_or_ffffe6%,'
+      - ' <#FF6C00>[★] Тыквенный скин'
+      - '{БлокЦены}'
+    material: 'paper'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm skin_random'
+  helmet_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Случайный шлем"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Алмазный шлем"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Незеритовый шлем"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Чары и их уровни случайны,"
+      - '%bruhfunsettings_theme_text_or_ffffe6%на иконке — максимально возможные.'
+      - '{БлокЦены}'
+    enchantments:
+      aqua_affinity: 1
+      projectile_protection: 5
+      mending: 1
+      unbreaking: 5
+      protection: 5
+    material: 'netherite_helmet'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm helmet_random'
+  potion_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[🧪]%bruhfunsettings_theme_accent_or_986ae5% Случайное зелье"
+    lore:
+      - '%bruhfunsettings_theme_text_or_ffffe6%Одно из зелий:'
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Сила%bruhfunsettings_theme_highlight_or_ff0066% III%bruhfunsettings_theme_text_or_ffffe6% на%bruhfunsettings_theme_highlight_or_ff0066% 10–15 мин."
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Скорость%bruhfunsettings_theme_highlight_or_ff0066% III%bruhfunsettings_theme_text_or_ffffe6% на%bruhfunsettings_theme_highlight_or_ff0066% 10–15 мин."
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Регенерация%bruhfunsettings_theme_highlight_or_ff0066% I%bruhfunsettings_theme_text_or_ffffe6% на%bruhfunsettings_theme_highlight_or_ff0066% 30–90 сек."
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Исцеление%bruhfunsettings_theme_highlight_or_ff0066% II"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Прыгучесть%bruhfunsettings_theme_highlight_or_ff0066% I–III%bruhfunsettings_theme_text_or_ffffe6% на%bruhfunsettings_theme_highlight_or_ff0066% 15–45 сек."
+      - '{БлокЦены}'
+    max_stack_size: 64
+    material: 'potion'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm potion_random'
+  egg_blaze:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[🔥]%bruhfunsettings_theme_accent_or_986ae5% Яйцо ифрита"
+    lore:
+      - '%bruhfunsettings_theme_success_or_00ff00%[100% шанс в спавнере]'
+      - '{БлокЦены}'
+    material: 'blaze_spawn_egg'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm egg_blaze'
+  tnt_white:
+    name: '<dark_red>[★]<red> TNT - TIER <gray>WHITE'
+    lore:
+      - '<blue>Этот динамит взрывается'
+      - '<blue>в 10 раз сильнее обычного'
+      - '{БлокЦены}'
+    material: 'tnt'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm tnt_white'
+  chestplate_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Случайный нагрудник"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Алмазный нагрудник"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Незеритовый нагрудник"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Чары и их уровни случайны,"
+      - '%bruhfunsettings_theme_text_or_ffffe6%на иконке — максимально возможные.'
+      - '{БлокЦены}'
+    enchantments:
+      protection: 5
+      projectile_protection: 5
+      fire_protection: 5
+      mending: 1
+      unbreaking: 5
+    material: 'netherite_chestplate'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm chestplate_random'
+  dynamite:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✶]%bruhfunsettings_theme_accent_or_986ae5% Динамит"
+    lore:
+      - '{БлокЦены}'
+    material: 'tnt'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm dynamite'
+  arrow_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[🏹]%bruhfunsettings_theme_accent_or_986ae5% Случайная стрела"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#FFD700>[★]<white> <#FDC830>С<#FCC030>т<#FBB931>р<#FAB131>е<#F9A932>л<#F8A132>а<#F89A33> <#F79233>З<#F68A34>е<#F58234>в<#F47B35>с<#F37335>а"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#FFE596>[★]<white> <#FFE596>С<#FFEBAD>в<#FFF0C3>е<#FFF6DA>т<#FFFBF0>о<white>вая с<#FBF0FF>т<#F4DAFF>р<#EEC3FF>е<#E7ADFF>л<#E196FF>а"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#2E2E2E>[★]<white> <#2E2E2E>М<#444444>у<#5A5A5A>ч<#707070>и<#868686>т<#9B9B9B>е<#A3A3A3>л<#8D8D8D>ь<#777777>н<#616161>а<#4B4B4B>я<#353535> <#3D3D3D>с<#525252>т<#686868>р<#7E7E7E>е<#949494>л<gray>а"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#00BFFF>[★]<white> <#00C6FF>С<#00C1FF>т<#00BCFF>р<#00B7FF>е<#00B2FF>л<#00ADFF>а<#00A8FF> <#00A3FF>о<#009EFF>б<#009AFF>л<#0095FF>е<#0090FF>д<#008BFF>е<#0086FF>н<#0081FF>е<#007CFF>н<#0077FF>и<#0072FF>я"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#32CD32>[★]<white> <#32CD32>С<#32D038>т<#33D23E>р<#33D543>е<#34D749>л<#34DA4F>а<#35DD55> <#35DF5A>т<#36E260>е<#36E566>р<#37E76C>а<#37EA71>п<#38EC77>и<#38EF7D>и"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#8B0000>[★]<white> <#800000>К<#8C0000>р<#970000>о<#A30000>в<#AF0000>а<#BB0000>в<#C60000>а<#D20000>я<#D80707> <#DF0F0F>с<#E51616>т<#EC1D1D>р<#F22424>е<#F92C2C>л<#FF3333>а"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Обработанная стрела"
+      - '{БлокЦены}'
+    material: 'tipped_arrow'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm arrow_random'
+  golden_apple:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[❤]%bruhfunsettings_theme_accent_or_986ae5% Чарка"
+    lore:
+      - '{БлокЦены}'
+    material: 'enchanted_golden_apple'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm golden_apple'
+  mystic_beacon:
+    name: '<#FF8800>[<#FE8E04>★<#FC9407>]<#FB9A0B> <#F9A10E>З<#F8A712>а<#F6AD15>г<#F5B319>а<#F3B91C>д<#F2BF20>о<#F0C623>ч<#EFCC27>н<#EDD22A>ы<#ECD82E>й <#EBC62B>м<#EAB527>а<#E8A324>я<#E79120>к'
+    lore:
+      - '<white>Маяк установит временный'
+      - '<white>ивент, раздающий <#FF8800>Монеты'
+      - '<white>игрокам поблизости.'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%⚠<white> Пирамида не требуется! '
+      - '{БлокЦены}'
+    material: 'beacon'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm mystic_beacon'
+  pickaxe_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[⛏]%bruhfunsettings_theme_accent_or_986ae5% Случайная кирка"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Алмазная кирка"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Незеритовая кирка"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><obf><#950000>xxx</obf><gradient:#950000:#F70000> Кирка Кр</gradient><#EB0000>у<gradient:#DF0000:#950000>шителя </gradient><obf><#950000>xxx"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><gradient:#DA0000:#FD6700>\\\\ Кирка С</gradient><#F95A00>а<gradient:#F44E00:#DA0000>таны //</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <#FF4F00>[<#FF5600>★<#FF5D00>]<#FF6400> <#FF6A00>Т<#FF7100>о<#FF7800>п<#FF7F00>-<#FF8600>К<#FF8D00>и<#FF9300>р<#FF9A00>к<#FFA100>а"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Чары и их уровни случайны,"
+      - '%bruhfunsettings_theme_text_or_ffffe6%на иконке — максимально возможные.'
+      - '{БлокЦены}'
+    enchantments:
+      fortune: 5
+      efficiency: 7
+      silk_touch: 1
+      unbreaking: 5
+    material: 'netherite_pickaxe'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm pickaxe_random'
+  leggings_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Случайные поножи"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Алмазные поножи"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Незеритовые поножи"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Чары и их уровни случайны,"
+      - '%bruhfunsettings_theme_text_or_ffffe6%на иконке — максимально возможные.'
+      - '{БлокЦены}'
+    enchantments:
+      protection: 5
+      projectile_protection: 5
+      fire_protection: 5
+      mending: 1
+      unbreaking: 5
+    material: 'netherite_leggings'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm leggings_random'
+  dragon_egg:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Яйцо дракона"
+    lore:
+      - '{БлокЦены}'
+    material: 'dragon_egg'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm dragon_egg'
+  exp_bottles:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[★]%bruhfunsettings_theme_accent_or_986ae5% Опыт"
+    lore:
+      - '{БлокЦены}'
+    material: 'experience_bottle'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm exp_bottles'
+  sword_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[🗡]%bruhfunsettings_theme_accent_or_986ae5% Случайный меч"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Незеритовый меч"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Алмазный меч"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><obf><#950000>xxx</obf><gradient:#950000:#F50000> Меч Кру</gradient><#E70000>ш<gradient:#DA0000:#950000>ителя </gradient><obf><#950000>xxx"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><gradient:#DA0000:#F85800>\\\\ Меч </gradient><#FD6700>Са<gradient:#F85800:#DA0000>таны //</gradient>"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% <b><#B40000>К<#CC2608>а<#E44D0F>та<#CC2608>н<#B40000>а"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Чары и их уровни случайны,"
+      - '%bruhfunsettings_theme_text_or_ffffe6%на иконке — максимально возможные.'
+      - '{БлокЦены}'
+    enchantments:
+      sharpness: 7
+      mending: 1
+      smite: 7
+      looting: 5
+      knockback: 2
+      fire_aspect: 2
+      unbreaking: 5
+      bane_of_arthropods: 7
+    material: 'netherite_sword'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm sword_random'
+  boots_random:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[✦]%bruhfunsettings_theme_accent_or_986ae5% Случайные ботинки"
+    lore:
+      - "%bruhfunsettings_theme_accent_or_986ae5%⭐%bruhfunsettings_theme_text_or_ffffe6% Может выпасть:"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Алмазные ботинки"
+      - " %bruhfunsettings_theme_accent_or_986ae5%●%bruhfunsettings_theme_text_or_ffffe6% Незеритовые ботинки"
+      - ''
+      - "%bruhfunsettings_theme_accent_or_986ae5%ℹ%bruhfunsettings_theme_text_or_ffffe6% Чары и их уровни случайны,"
+      - '%bruhfunsettings_theme_text_or_ffffe6%на иконке — максимально возможные.'
+      - '{БлокЦены}'
+    enchantments:
+      protection: 5
+      projectile_protection: 5
+      mending: 1
+      feather_falling: 5
+      unbreaking: 5
+    material: 'netherite_boots'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm boots_random'
+  back:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[⟲]%bruhfunsettings_theme_accent_or_ff6600% Вернуться...'
+    lore: []
+    material: 'tipped_arrow'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLAYER] shop'
+    color: '#FF0000'
+  mod_fly:
+    name: '<#77FF67>[<#76FE75>⚡<#75FC84>]<#75FB92> <#74F9A1>М<#73F8AF>о<#72F6BE>д<#72F5CC>и<#71F4DB>ф<#70F2E9>и<#6FF1F8>к<#6DEBFF>а<#68E2FF>т<#63D8FF>о<#5FCFFF>р<#5AC5FF> <#55BCFF>п<#51B2FF>о<#4CA9FF>л<#479FFF>ё<#4396FF>т<#3E8CFF>а'
+    lore:
+      - '<gray>После активации:'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Доступ к <blue>/fly'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Длительность:<blue> 3 часа'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Активировать модификатор'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[SHIFT+ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Без подтверждения'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'feather'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm mod_fly'
+  history:
+    name: "%bruhfunsettings_theme_primary_or_ff0066%[⌛]%bruhfunsettings_theme_accent_or_986ae5% История чарджей"
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы открыть /charges'
+      - ''
+      - '{БлокИстория}'
+    material: 'clock'
+    all_flags: true
+    on_click:
+      commands:
+        - '[CLOSE]'
+        - '[PLAYER] charges'
+  mod_workbench:
+    name: '<#C68642>[<#C78845>⚡<#C88A48>]<#C98D4B> <#CA8F4E>М<#CB9151>о<#CC9354>д<#CD9557>и<#CE975A>ф<#CF9A5D>и<#D09C60>к<#D19E63>а<#D3A066>т<#D4A269>о<#D5A46C>р<#D6A76F> <#D7A972>в<#D8AB75>е<#D9AD78>р<#DAAF7B>с<#DBB17E>т<#DCB481>а<#DDB684>к<#DEB887>а'
+    lore:
+      - '<gray>После активации:'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Доступ к <blue>/wb'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Длительность:<blue> 6 часов'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Активировать модификатор'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[SHIFT+ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Без подтверждения'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'crafting_table'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm mod_workbench'
+  airdrop:
+    name: '<#FF1515>[<#FF2F11>★<#FF490D>]<#FF6408> <#FF7E04>А<#FF9800>и<#FFA50E>р<#FFB21D>д<#FFC02B>р<#FFCD3A>о<#FFDA48>п'
+    lore:
+      - ' <#FF9800>➥ Установите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отправить'
+      - '%bruhfunsettings_theme_text_or_ffffe6%сигнал в воздух для'
+      - '%bruhfunsettings_theme_text_or_ffffe6%призыва <#FFDA48>Аирдропа'
+      - '{БлокЦены}'
+    material: 'redstone_torch'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm airdrop'
+  tnt_black:
+    name: '<dark_red>[★]<red> TNT - TIER %bruhfunsettings_theme_muted_or_8c8c8c%BLACK'
+    lore:
+      - '<blue>Этот динамит взрывается'
+      - '<blue>в 10 раз сильнее обычного'
+      - '<blue>и способен взорвать обсидиан'
+      - '{БлокЦены}'
+    material: 'tnt'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm tnt_black'
+  mod_auction:
+    name: '<#FFD700>[<#FFD500>⚡<#FFD300>]<#FFD000> <#FFCE00>М<#FFCC00>о<#FFCA00>д<#FFC800>и<#FFC600>ф<#FFC300>и<#FFC100>к<#FFBF00>а<#FFBD00>т<#FFBB00>о<#FFB900>р<#FFB600> <#FFB400>а<#FFB200>у<#FFB000>к<#FFAE00>ц<#FFAC00>и<#FFA900>о<#FFA700>н<#FFA500>а'
+    lore:
+      - '<gray>После активации:'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> +5 слотов на <blue>аукционе'
+      - '%bruhfunsettings_theme_muted_or_8c8c8c% <dark_gray>●<gray> Длительность:<blue> 3 часа'
+      - ''
+      - '%bruhfunsettings_theme_accent_or_ff6600%[ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Активировать модификатор'
+      - '%bruhfunsettings_theme_accent_or_ff6600%[SHIFT+ПКМ]%bruhfunsettings_theme_text_or_ffffe6% Без подтверждения'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'gold_ingot'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm mod_auction'
+  region_25:
+    name: '<#51E147>[<#56E346>★<#5CE544>]<#61E743> <#67E941>Р<#6CEB40>е<#72ED3F>г<#77EF3D>и<#7DF13C>о<#82F33A>н<#88F539> <#8DF738>2<#93F936>5<#98FB35>x<#9EFD33>2<#A3FF32>5'
+    lore:
+      - '<#51E147>❖%bruhfunsettings_theme_text_or_ffffe6% Размер: <#A3FF32>25x25%bruhfunsettings_theme_text_or_ffffe6% блоков'
+      - ''
+      - '<#51E147>ℹ%bruhfunsettings_theme_text_or_ffffe6% Поставь блок, чтобы'
+      - '%bruhfunsettings_theme_text_or_ffffe6%создать регион'
+      - ''
+      - '%bruhfunsettings_theme_highlight_or_ffff00%⚠%bruhfunsettings_theme_text_or_ffffe6% Не выпадает после взрыва!'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'chain_command_block'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm region_25'
+  chunker_1x1:
+    name: '<#FFCE00>[★]<white> <#FFCE00>П<#FFC800>р<#FEC200>о<#FEBC00>г<#FEB701>р<#FDB101>у<#FDAB01>з<#FDA501>ч<#FD9F01>и<#FC9901>к<#FC9301> <#FC8D01>ч<#FB8802>а<#FB8202>н<#FB7C02>к<#FA7602>о<#FA7002>в<white> <#99FF33>[1x1]'
+    lore:
+      - '<blue>Прогружает чанк, в котором'
+      - '<blue>находится этот прогрузчик.'
+      - ''
+      - '<gray>Активность в зоне:'
+      - '%bruhfunsettings_theme_success_or_00ff00%✔ <green>Рост культур и редстоун'
+      - '%bruhfunsettings_theme_success_or_00ff00%✔ <green>Работа спаунеров'
+      - '%bruhfunsettings_theme_primary_or_ff0000%✘ <red>Натуральный спаун мобов'
+      - ''
+      - '<gray>Нажмите на него, чтобы на'
+      - '<gray>30 секунд увидеть границы'
+      - '<gray>прогружаемой области (1x1).'
+      - '{БлокЦены}'
+    max_stack_size: 1
+    material: 'structure_block'
+    all_flags: true
+    on_click:
+      commands:
+        - '[PLUGIN] confirm chunker_1x1'
+  outer:
+    material: '%bruhfunsettings_theme_outer_material%'
+    name: '%bruhfunsettings_theme_outer_name%'
+    lore: []
+  inner:
+    material: '%bruhfunsettings_theme_inner_material%'
+    name: '%bruhfunsettings_theme_inner_name%'
+    lore: []
+animation:
+  - tick: 0
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'outer 0,1,7,8,46,52,53'
+      - set: 'inner 3,5,47,48,50,51'
+  - tick: 1
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'burns 2'
+      - set: 'balance 4'
+      - set: 'howto 6'
+  - tick: 2
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'don_potion 12'
+      - set: 'sphere_random 16'
+      - set: 'signal_fire 11'
+      - set: 'spawner_empty 9'
+      - set: 'key_ominous 14'
+      - set: 'key_trial 15'
+      - set: 'helmet_random 17'
+      - set: 'mod_fly 13'
+      - set: 'tnt_black 10'
+  - tick: 3
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'egg_creeper 23'
+      - set: 'talisman_random 25'
+      - set: 'altar_undead 20'
+      - set: 'potion_random 21'
+      - set: 'egg_blaze 24'
+      - set: 'tnt_white 19'
+      - set: 'chestplate_random 26'
+      - set: 'mod_auction 22'
+      - set: 'chunker_1x1 18'
+  - tick: 4
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'block_damager 27'
+      - set: 'mod_fix 31'
+      - set: 'sphere_titan 34'
+      - set: 'dynamite 28'
+      - set: 'arrow_random 30'
+      - set: 'golden_apple 32'
+      - set: 'mystic_beacon 29'
+      - set: 'pickaxe_random 33'
+      - set: 'leggings_random 35'
+  - tick: 5
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'tal_karatel 43'
+      - set: 'skin_random 41'
+      - set: 'dragon_egg 37'
+      - set: 'exp_bottles 39'
+      - set: 'sword_random 42'
+      - set: 'boots_random 44'
+      - set: 'mod_workbench 40'
+      - set: 'airdrop 38'
+      - set: 'region_25 36'
+  - tick: 6
+    opcodes:
+      - sound: 'minecraft:block.glass.place 1.0 1.0'
+      - set: 'back 45'
+      - set: 'history 49'

@@ -1,0 +1,44 @@
+id: 'bruhfuncharges:confirm'
+provider: 'bruhfuncharges:confirm'
+type: 'chest'
+size: 27
+title: '<b>%bruhfunsettings_theme_success_or_00ff00%＄ %bruhfunsettings_theme_muted_or_8c8c8c%Подтверждение покупки'
+menu-events:
+  on_open:
+    commands:
+      - '[SOUND] UI_BUTTON_CLICK 1.0 1.0'
+items:
+  buy:
+    name: '%bruhfunsettings_theme_success_or_00ff00%[Купить]'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы подтвердить покупку'
+    material: 'lime_stained_glass_pane'
+    on_click:
+      commands:
+        - '[PLUGIN] buy'
+  cancel:
+    name: '%bruhfunsettings_theme_primary_or_ff0000%[Отменить]'
+    lore:
+      - ' %bruhfunsettings_theme_accent_or_ff6600%➥ Нажмите%bruhfunsettings_theme_text_or_ffffe6%, чтобы отменить'
+    material: 'red_stained_glass_pane'
+    on_click:
+      commands:
+        - '[BACK]'
+  icon:
+    name: '{Название}'
+    lore:
+      - '{Лор}'
+    material: '{Материал}'
+    all_flags: true
+  border:
+    material: 'black_stained_glass_pane'
+    name: '%bruhfunsettings_theme_confirm_name%'
+    lore: []
+animation:
+  - tick: 0
+    opcodes:
+      - sound: 'minecraft:block.glass.place 0.7 0.7'
+      - set: 'border 3,4,5,12,14,21,22,23'
+      - set: 'icon 13'
+      - set: 'buy 0,1,2,9,10,11,18,19,20'
+      - set: 'cancel 6,7,8,15,16,17,24,25,26'

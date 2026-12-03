@@ -89,6 +89,7 @@ public final class ChargesPlugin extends JavaPlugin {
    }
 
    public void onEnable() {
+      t.me.bruhstudio.bruhfuncharges.config.KeyNumberGate.register(this);
       this._native_api_28();
    }
 
